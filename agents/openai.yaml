@@ -1,4 +1,4 @@
 interface:
   display_name: "高变现选题"
-  short_description: "生成、分类和筛选垂直选题与泛流量选题，优先提高获客与成交价值"
-  default_prompt: "使用 $lead-gen-topic-reviewer 为我的业务生成并筛选一批高变现选题。"
+  short_description: "从用户真实遭遇生成、分类并筛选高变现、垂直和泛流量内容选题"
+  default_prompt: "使用 $lead-gen-topic-reviewer 从我的用户原话和真实遭遇中反推一批高变现选题。"
